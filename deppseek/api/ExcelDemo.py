@@ -1,7 +1,7 @@
 import openpyxl
 
 # 打开Excel文件
-workbook = openpyxl.load_workbook('功能点拆分.xlsx')
+workbook = openpyxl.load_workbook('../ollam/功能点拆分.xlsx')
 
 # 初始化一个列表来存储所有的结果
 all_results = []

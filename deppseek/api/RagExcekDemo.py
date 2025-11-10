@@ -7,7 +7,7 @@ from tqdm import tqdm
 # 步骤 1：解析Excel文件并提取数据
 def parse_excel():
     # 打开Excel文件
-    workbook = openpyxl.load_workbook('功能点拆分.xlsx')
+    workbook = openpyxl.load_workbook('deppseek/api/功能点拆分.xlsx')
     # 初始化一个列表来存储所有的结果
     all_results = []
     # 遍历所有工作表
@@ -130,7 +130,7 @@ def generate_queries(question, subsystems, categories, reuse_levels, modificatio
 # 主函数
 def main():
     api_key = "sk-e8916d2c1ee941b8ae03a25bcb77e48c"
-    output_file = 'functional_points.txt'
+    output_file = '../api/functional_points.txt'
     # 定义子系统、分类、重用程度、修改类型、一级模块的列表
     subsystems = "监控模块"
     question = "CRTS25-U-013 CVE-2024-1442 Grafana 权限管理不当漏洞修复" + subsystems
